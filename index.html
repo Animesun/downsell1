@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Espera — Última Oportunidad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<script>
+  const _w=console.warn.bind(console);
+  console.warn=(...a)=>{if(a[0]&&String(a[0]).includes('cdn.tailwindcss.com'))return;_w(...a);};
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],heading:['"Space Grotesk"','sans-serif']}}}}</script>
+<style>
+  html,body{background:#0a0a0a;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden;scroll-behavior:smooth}
+  h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif}
+  .fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease-out,transform .6s ease-out}
+  .fade-in.visible{opacity:1;transform:translateY(0)}
+  @keyframes pulseScale{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}.anim-pulse-scale{animation:pulseScale 2s ease-in-out infinite}
+  @keyframes softPulse{0%,100%{opacity:.7}50%{opacity:1}}.anim-soft-pulse{animation:softPulse 2.5s ease-in-out infinite}
+  @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+  .shimmer-text{background:linear-gradient(90deg,#a78bfa,#e879f9,#38bdf8,#a78bfa);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 3s linear infinite}
+</style>
+</head>
+<body class="min-h-screen bg-[#0a0a0a] text-white">
+
+<!-- ALERT BANNER -->
+<div class="sticky top-0 z-50 bg-gradient-to-r from-red-600 via-red-500 to-orange-500 py-3 px-4 shadow-lg">
+  <div class="max-w-3xl mx-auto flex items-center justify-center gap-2 text-center">
+    <span class="text-xl animate-pulse">⚠️</span>
+    <p class="text-sm md:text-base font-extrabold">¡ESPERA! Antes de llevarte a tu área de descargas...</p>
+  </div>
+</div>
+
+<!-- HERO & IMMEDIATE OFFER -->
+<section class="py-12 px-4">
+  <div class="max-w-3xl mx-auto text-center fade-in">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+      Lo entiendo. Sé perfectamente<br/>
+      <span class="shimmer-text">lo que estás pensando.</span>
+    </h1>
+    <p class="text-base md:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed mb-6">
+      Sé que ya leíste todo lo que <strong>El Sublimador Rentable</strong> puede hacer por tu negocio, y si estás aquí, es porque <span class="text-white font-bold underline decoration-red-400 decoration-2 underline-offset-2">el precio te hizo dudar</span>.
+    </p>
+    <p class="text-base md:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10">
+      Pero no quiero que te vayas sin la pieza clave para monetizar tus diseños. Así que haré algo loco: <strong class="text-purple-400">Te daré acceso completo por solo $3.99. Literalmente el precio de un café.</strong>
+    </p>
+
+    <!-- The Deal Box -->
+    <div class="max-w-md mx-auto bg-[#1a1a1a] border-2 border-purple-500 rounded-3xl p-8 relative shadow-[0_0_40px_rgba(168,85,247,0.2)]">
+      <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-500 text-white font-bold rounded-full px-4 py-1 text-xs whitespace-nowrap">⚡ OFERTA IRREPETIBLE</span>
+      
+      <div class="relative w-full max-w-[200px] mx-auto mb-6">
+        <div class="absolute -inset-1 bg-purple-500/20 rounded-xl blur-lg"></div>
+        <img src="https://res.cloudinary.com/daijidw3t/image/upload/v1780596606/ChatGPT-Image-4-jun-2026_-13_07_26_ogvwyq.webp" alt="Mockup El Sublimador Rentable" class="relative w-full h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500 object-contain rounded-lg"/>
+      </div>
+
+      <p class="text-xs text-slate-500"><span class="line-through">$29 USD</span> &rarr; <span class="line-through text-slate-400">$6.99 USD</span></p>
+      <div class="flex items-end justify-center gap-1 mt-1 mb-6">
+        <span class="text-5xl font-extrabold text-purple-400">$3.99</span>
+        <span class="text-slate-400 mb-1 text-sm">pago único</span>
+      </div>
+
+      <a href="#oferta-final" class="block w-full bg-purple-600 hover:bg-purple-500 text-white font-extrabold text-sm md:text-base py-4 px-6 rounded-full shadow-[0_0_20px_rgba(168,85,247,0.4)] hover:scale-105 transition-all duration-300">
+        👉 Sí, lo quiero por $3.99
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SNEAK PEEK VIDEO -->
+<section class="py-12 px-4 bg-[#111111]">
+  <div class="max-w-xl mx-auto text-center fade-in">
+    <h2 class="text-xl md:text-2xl font-extrabold text-white mb-2">Un vistazo rápido por dentro 👀</h2>
+    <p class="text-purple-300 text-sm mb-8 font-medium">Esto es a lo que tendrás acceso de inmediato:</p>
+    
+    <div class="relative max-w-[280px] mx-auto rounded-3xl overflow-hidden shadow-[0_0_40px_rgba(168,85,247,0.2)] border-4 border-[#1a1a1a] bg-black">
+      <video 
+        src="https://res.cloudinary.com/daijidw3t/video/upload/v1780598689/vide_bmzfrp.mp4" 
+        class="w-full h-auto block"
+        autoplay loop muted playsinline>
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- COMPACT REMINDER -->
+<section class="py-12 px-4 bg-[#0a0a0a]">
+  <div class="max-w-2xl mx-auto fade-in">
+    <h2 class="text-xl font-extrabold text-center mb-8">Te recuerdo todo lo que te llevas hoy:</h2>
+    <div class="space-y-4 max-w-lg mx-auto">
+      <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex gap-4 items-center">
+        <span class="text-2xl bg-purple-500/20 w-10 h-10 flex items-center justify-center rounded-full shrink-0">🗺️</span>
+        <p class="text-sm text-slate-200"><strong>El mapa de tus 6 mejores clientes locales.</strong> A quién buscar, dónde y qué decirles.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex gap-4 items-center">
+        <span class="text-2xl bg-purple-500/20 w-10 h-10 flex items-center justify-center rounded-full shrink-0">💬</span>
+        <p class="text-sm text-slate-200"><strong>Scripts de WhatsApp (Copia y pega).</strong> Sin improvisar, cierra ventas más rápido.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex gap-4 items-center">
+        <span class="text-2xl bg-purple-500/20 w-10 h-10 flex items-center justify-center rounded-full shrink-0">🛡️</span>
+        <p class="text-sm text-slate-200"><strong>Antídoto a las objeciones.</strong> Respuestas exactas cuando te dicen "Está caro" o "Lo pienso".</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex gap-4 items-center">
+        <span class="text-2xl bg-purple-500/20 w-10 h-10 flex items-center justify-center rounded-full shrink-0">📅</span>
+        <p class="text-sm text-slate-200"><strong>Plan de Acción de 14 días.</strong> Tareas diarias exactas para ver resultados rápidos.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-4 flex gap-4 items-center">
+        <span class="text-2xl bg-purple-500/20 w-10 h-10 flex items-center justify-center rounded-full shrink-0">💰</span>
+        <p class="text-sm text-slate-200"><strong>Fórmula de Precios.</strong> Cobra lo justo en LATAM sin perder margen ni clientes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-12 px-4 bg-[#111111]">
+  <div class="max-w-2xl mx-auto fade-in">
+    <h2 class="text-xl md:text-2xl font-extrabold text-center mb-6">⭐ Sublimadores que ya están vendiendo</h2>
+    <div class="grid sm:grid-cols-2 gap-4">
+      <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+        <div class="text-yellow-400 mb-2 text-sm">★★★★★</div>
+        <p class="text-slate-300 text-sm italic leading-relaxed mb-4">"Tenía miles de diseños guardados. Usé el script con tiendas locales de cómics y en 4 días cerré 30 tazas y 20 playeras."</p>
+        <p class="font-bold text-white text-xs">— Javier M.</p>
+      </div>
+      <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+        <div class="text-yellow-400 mb-2 text-sm">★★★★★</div>
+        <p class="text-slate-300 text-sm italic leading-relaxed mb-4">"El script para colegios me funcionó perfecto. En el día 6 ya tenía confirmado un pedido de 45 camisetas."</p>
+        <p class="font-bold text-white text-xs">— Mariana T.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="oferta-final" class="py-12 px-4 bg-[#0a0a0a]">
+  <div class="max-w-lg mx-auto fade-in">
+    <div class="rounded-3xl border-2 border-purple-500 bg-[#1a1a1a] p-8 relative">
+      <div class="text-center mb-6">
+        <h3 class="text-xl font-extrabold text-white mb-1">Última Oportunidad</h3>
+        <p class="text-xs text-slate-400">Acceso de por vida · Descarga inmediata</p>
+      </div>
+
+      <p class="anim-soft-pulse text-yellow-300 text-xs font-bold text-center mb-6">🛡️ 7 días de garantía — 100% de devolución sin preguntas</p>
+
+      <div id="hotmart-sales-funnel" class="w-full"></div>
+
+      <button onclick="window.location.href='#'" class="w-full mt-6 text-[11px] text-slate-500 hover:text-slate-400 transition-colors underline bg-transparent border-none cursor-pointer">
+        No gracias, definitivamente prefiero seguir batallando sin clientes. Llévame a mis diseños.
+      </button>
+
+      <p class="text-[10px] text-slate-600 text-center mt-4">🔒 Pago 100% seguro por Hotmart</p>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-white/10 py-6 px-4 bg-[#111111]">
+  <p class="text-xs text-slate-700 text-center">El Sublimador Rentable — Para sublimadores que quieren convertir sus diseños en ingresos reales.</p>
+</footer>
+
+<script>
+  // Fade observer
+  const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');io.unobserve(x.target)}}),{rootMargin:'-40px'});
+  document.querySelectorAll('.fade-in').forEach(el=>io.observe(el));
+
+  // Hotmart
+  (function(){const s=document.createElement('script');s.src='https://checkout.hotmart.com/lib/hotmart-checkout-elements.js';s.async=true;s.onload=function(){if(window.checkoutElements){try{window.checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')}catch(e){console.error(e)}}};document.head.appendChild(s)})();
+</script>
+</body>
+</html>
